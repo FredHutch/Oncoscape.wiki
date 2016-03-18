@@ -38,7 +38,7 @@ Or if you're using SSH
 
 After doing that, follow the [Installation](https://github.com/FredHutch/Oncoscape/wiki/Installation) to install, test, and run the software package.
 
-Check out our [cheatsheet](cheatsheet.md) for tips and tricks for some common git commands.
+Check out our [cheatsheet](https://github.com/FredHutch/Oncoscape/blob/develop/cheatsheet.md) for tips and tricks for some common git commands.
 
 ### How is the codebase organized?
 
@@ -54,17 +54,17 @@ Currently, we use R packages to store data and perform computational analysis.
 
 Each dataset is an instance of the `SttrDataPackage` class, with molecular data organized into simple data.frames and matrices and 
 the clinical histories represented by the `PatientHistory` class. The unit tests for each dataset are a great way to get familiar 
-with the accessor functions - eg [dataPackages/TCGAgbm/inst/scripts/test_TCGAgbm.R](dataPackages/TCGAgbm/inst/unitTests/test_TCGAgbm.R)
+with the accessor functions - eg [https://github.com/FredHutch/Oncoscape/blob/develop/dataPackages/TCGAgbm/inst/scripts/test_TCGAgbm.R](https://github.com/FredHutch/Oncoscape/blob/develop/dataPackages/TCGAgbm/inst/unitTests/test_TCGAgbm.R)
 
 For computationally intensive  or complex analyses, there are separate R packages for performing these functions.  These are stored 
-in [analysisPackages](analysisPackages/) and include methods such as PCA (principle component analysis) and 
+in [analysisPackages](https://github.com/FredHutch/Oncoscape/blob/develop/analysisPackages/) and include methods such as PCA (principle component analysis) and 
 PLSR (partial least squares regression).  Have a bioconductor or other tool you'd like to include?  Add it here!
 
 Creating interactive and coupled displays of data and analysis is a major focus of Oncoscape.  Each feature (shown as tabs)
 can be individually developed and loosely coupled for users to pass information among tools using the point-and-click interface.
 In the current incarnation, each tab/feature contains a widget.html and Module.js file that includes all the necessary HTML and Javascript
 code to interpret and display information.  Features can be developed and deployed individually using the makefile within that folder 
--eg [Oncoscape/inst/scripts/pca/makefile](Oncoscape/inst/scripts/pca/makefile) or added to a collection of tabs through the `apps` directory [Oncoscape/inst/scripts/apps/](Oncoscape/inst/scripts/apps/oncoscape/widget.html).
+-eg [Oncoscape/inst/scripts/pca/makefile](https://github.com/FredHutch/Oncoscape/blob/develop/Oncoscape/inst/scripts/pca/makefile) or added to a collection of tabs through the `apps` directory [Oncoscape/inst/scripts/apps/](https://github.com/FredHutch/Oncoscape/blob/develop/Oncoscape/inst/scripts/apps/oncoscape/widget.html).
 
 
 ### What needs to be done?
