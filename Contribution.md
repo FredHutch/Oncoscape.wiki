@@ -54,7 +54,7 @@ Currently, we use R packages to store data and perform computational analysis.
 
 Each dataset is an instance of the `SttrDataPackage` class, with molecular data organized into simple data.frames and matrices and 
 the clinical histories represented by the `PatientHistory` class. The unit tests for each dataset are a great way to get familiar 
-with the accessor functions - eg [https://github.com/FredHutch/Oncoscape/blob/develop/dataPackages/TCGAgbm/inst/scripts/test_TCGAgbm.R](https://github.com/FredHutch/Oncoscape/blob/develop/dataPackages/TCGAgbm/inst/unitTests/test_TCGAgbm.R)
+with the accessor functions - eg [dataPackages/TCGAgbm/inst/scripts/test_TCGAgbm.R](https://github.com/FredHutch/Oncoscape/blob/develop/dataPackages/TCGAgbm/inst/unitTests/test_TCGAgbm.R)
 
 For computationally intensive  or complex analyses, there are separate R packages for performing these functions.  These are stored 
 in [analysisPackages](https://github.com/FredHutch/Oncoscape/blob/develop/analysisPackages/) and include methods such as PCA (principle component analysis) and 
