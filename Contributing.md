@@ -36,7 +36,7 @@ Or if you're using SSH
 
 `git clone git@github.com:MY-USERNAME-HERE/Oncoscape.git Oncoscape`
 
-After doing that, follow the [Installation instructions](INSTALL.md) to install, test, and run the software package.
+After doing that, follow the [Installation](https://github.com/FredHutch/Oncoscape/wiki/Installation) to install, test, and run the software package.
 
 Check out our [cheatsheet](cheatsheet.md) for tips and tricks for some common git commands.
 
