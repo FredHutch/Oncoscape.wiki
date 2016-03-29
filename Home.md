@@ -1,6 +1,6 @@
 [<img src="https://github.com/FredHutch/Oncoscape/blob/newReadme/img/STTR%20Cancer%20Binder_spine_horizontal.png">](http://www.sttrcancer.org/en.html)
 
-[<img src="http://oncoscape-static.s3-website-us-west-2.amazonaws.com/images/oncoscape_logo_FINAL.png">](http://www.sttrcancer.org/en.html)
+[<img src="https://github.com/FredHutch/Oncoscape/blob/newReadme/img/oncoscape_bigger2.png">](http://www.sttrcancer.org/en.html)
 
 Oncoscape is a [web application](http://oncoscape.sttrcancer.org) that hosts an integrated suite of analysis tools for users to explore hypotheses related to molecular and clinical data in order to better understand cancer biology and treatment options.
 
