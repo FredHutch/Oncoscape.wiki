@@ -2,7 +2,7 @@
 
 [<img src="https://github.com/FredHutch/Oncoscape/blob/newReadme/img/oncoscape_bigger2.png" width="1000">](http://oncoscape.sttrcancer.org)
 
-**[ONCOSCAPE](http://oncoscape.sttrcancer.org)** is an open-source, web-accessible visualization tool created at the **[Fred Hutchinson Cancer Research Center (Fred Hutch)](www.fhcrc.org)** under the auspices of the **[Solid Tumor Translational Research](http://www.sttrcancer.org)** initiative to be utilized by researchers and clinicians. 
+**[ONCOSCAPE](http://oncoscape.sttrcancer.org)** is an open-source, web-accessible visualization tool created at the **[Fred Hutchinson Cancer Research Center (Fred Hutch)](http://www.fredhutch.org/)** under the auspices of the **[Solid Tumor Translational Research](http://www.sttrcancer.org)** initiative to be utilized by researchers and clinicians. 
 
 Oncoscape is as an **SPA** -- a single page web application -- using **JavaScript** in the browser and **R** (primarily) on the backend server. It is an R package, though the immediate web-facing http server, currently written in R, will likely change over time to a more traditional architecture. Oncoscape is to provide browser-based, user-friendly data exploration tools for rich clinical and molecular cancer data, supported by statistically powerful analysis. R is very well-suited to handling data, and performing analysis. JavaScript in the browser provides a rich and nimble user experience.  Data & methods are sent and received through websockets using the chinook protocol (https://github.com/oncoscape/chinook) for message passing.		
 
