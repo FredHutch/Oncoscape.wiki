@@ -18,10 +18,10 @@
 
 ## Timeline
 
-![TimeLine](https://github.com/FredHutch/Oncoscape/blob/newReadme/img/UserDoc_Node/TimeLine.png)
+![TimeLine](https://github.com/FredHutch/Oncoscape/blob/newReadme/img/UserDoc_Node/TimeLine3.png)
 ![TimeLine2](https://github.com/FredHutch/Oncoscape/blob/newReadme/img/UserDoc_Node/TimeLine2.png)
-![TimeLine3](https://github.com/FredHutch/Oncoscape/blob/newReadme/img/UserDoc_Node/TimeLine3.png)
-![TimeLine4](https://github.com/FredHutch/Oncoscape/blob/newReadme/img/UserDoc_Node/TimeLine4.png)
+![TimeLine3](https://github.com/FredHutch/Oncoscape/blob/newReadme/img/UserDoc_Node/TimeLine1.png)
+
 ## Pathway
 
 ![8_SendSelectionToPatientMarker](https://github.com/FredHutch/Oncoscape/blob/newReadme/img/UserDoc_Node/Pathway.png)
