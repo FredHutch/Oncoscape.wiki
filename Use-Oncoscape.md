@@ -18,9 +18,9 @@
 
 ## Timeline
 
-![TimeLine](https://github.com/FredHutch/Oncoscape/blob/newReadme/img/UserDoc_Node/TimeLine3.png)
+![TimeLine3](https://github.com/FredHutch/Oncoscape/blob/newReadme/img/UserDoc_Node/TimeLine3.png)
 ![TimeLine2](https://github.com/FredHutch/Oncoscape/blob/newReadme/img/UserDoc_Node/TimeLine2.png)
-![TimeLine3](https://github.com/FredHutch/Oncoscape/blob/newReadme/img/UserDoc_Node/TimeLine1.png)
+![TimeLine](https://github.com/FredHutch/Oncoscape/blob/newReadme/img/UserDoc_Node/TimeLine.png)
 
 ## Pathway
 
