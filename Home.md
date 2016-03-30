@@ -1,3 +1,5 @@
+
+***
 [<img src="https://github.com/FredHutch/Oncoscape/blob/newReadme/img/STTR%20Cancer%20Binder_spine_horizontal.png">](http://www.sttrcancer.org/en.html)
 
 [<img src="https://github.com/FredHutch/Oncoscape/blob/newReadme/img/oncoscape_bigger2.png" width="1000">](http://oncoscape.sttrcancer.org)
@@ -9,7 +11,9 @@ Oncoscape is as an **SPA** -- a single page web application -- using **JavaScrip
 
 Unique features and contributions of Oncoscape are based on the intersection of  **cancer biology**,  **clinical oncology**, and the most advanced **computational methodology**. Through the utilization of sophisticated analytics, domain specific knowledge, and curation of clinical records, novel visualizations and computational algorithms were developed to connect and display informative combinations of diverse data types. The ability for the user to then selectively link results among methods through simple browser interactions allows for rapid hypothesis exploration without the need for computational skills. Additional and external methods and features can be easily integrated into Oncoscape through the loosely coupled communication protocol, which allows for unimpeded growth and adoption of emerging technologies. 
 
-Deidentified data comes from the Fred Hutch Cancer Consortium consented research subjects, and other public resources such as **[The Cancer Genome Atlas (TCGA)](https://tcga-data.nci.nih.gov/tcga/)**. The TCGA is a coordinated effort of the NCI and the National Human Genome Research Institute (NHGRI) to accelerate our understanding of cancer biology through large scale, high-throughput genomic analysis. Combining multiple datasets allows users to both explore patterns and connections among molecular and clinical characteristics then validate findings in an independent study. Finding consistent trends across different datasets can help researchers define new testable hypotheses leading to new discoveries relevant to patient care. 
+Deidentified data comes from the Fred Hutch Cancer Consortium consented research subjects, and other public resources such as **[The Cancer Genome Atlas (TCGA)](https://tcga-data.nci.nih.gov/tcga/)**. The TCGA is a coordinated effort of the NCI and the National Human Genome Research Institute (NHGRI) to accelerate our understanding of cancer biology through large scale, high-throughput genomic analysis. Combining multiple datasets allows users to both explore patterns and connections among molecular and clinical characteristics then validate findings in an independent study. 
+***
+Finding consistent trends across different datasets can help researchers define new testable hypotheses leading to new discoveries relevant to patient care. 
 
 It is the intention of Fred Hutch to allow contributors **across the county to pool large datasets on cancer patients**. This will give researchers the statistical power to explore populations of a sufficient size so they can detect patterns among patient subgroups, e.g. triple negative breast cancers. Small, disjointed datasets may have too few patients to properly compare cancer subtypes and not being able to distinctly define the patient group may dilute the analysis.
 
