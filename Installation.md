@@ -162,9 +162,6 @@ Proxy Server Started On: 80
 
 After the Oncoscape application has started, open a web browser and navigate to http://localhost to access Oncoscape. If you are running Oncoscape on a remote server, you'll need open a web browser and navigate to the Oncoscape application replacing "yourservername.com" with the name of the server where Oncoscape is running.
 
-> http://yourservername.com
-
-
 ## 4. Running and Developing Oncoscape with Docker
 
 Oncoscape is currently available as a Docker container on Docker Hub at:
