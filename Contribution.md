@@ -8,7 +8,7 @@ Thanks for your interest in supporting our mission - to develop software that ad
 Both software development and cancer research require multi-disciplinary expertise and collaboration, and we welcome any and all help whether it be submitting issues, writing docs, making code changes, or even linking/developing entire features.  If you haven't already, start by signing up for a [GitHub account](https://github.com/signup/free).
 
 
-## Getting Started
+## Clone the Oncoscape Repository
 
 ![oncoscape_user_flowchart_final](https://cloud.githubusercontent.com/assets/15098135/12570250/d3c0ab8a-c38a-11e5-85f5-61ff83c27cfe.png)
 
