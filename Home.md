@@ -1,7 +1,7 @@
 
-[<img src="https://github.com/FredHutch/Oncoscape/blob/newReadme/img/STTR%20Cancer%20Binder_spine_horizontal.png">](http://www.sttrcancer.org/en.html)
+[<img src="https://cloud.githubusercontent.com/assets/5760217/14292885/e75c9976-fb1e-11e5-8802-73b1ee8c45b5.png">](http://www.sttrcancer.org/en.html)
 
-[<img src="https://github.com/FredHutch/Oncoscape/blob/newReadme/img/oncoscape_bigger2.png" width="1000">](http://oncoscape.sttrcancer.org)
+[<img src="https://cloud.githubusercontent.com/assets/5760217/14292641/cf872362-fb1d-11e5-97de-7e3eda9ce4cb.png" width="1000">](http://oncoscape.sttrcancer.org)
 ---
 **[ONCOSCAPE](http://oncoscape.sttrcancer.org)** is an open-source, web-accessible visualization tool created at the **[Fred Hutchinson Cancer Research Center (Fred Hutch)](http://www.fredhutch.org/)** under the auspices of the **[Solid Tumor Translational Research](http://www.sttrcancer.org)** initiative to be utilized by researchers and clinicians. 
 
