@@ -53,6 +53,9 @@ Creating interactive and coupled displays of data and analysis is a major focus 
 In the current incarnation, each feature contains a widget.html and Module.js file that includes all the necessary HTML and Javascript code to interpret and display information.  Features can be developed and deployed individually using the makefile within that folder 
 -eg [Oncoscape/inst/scripts/pca/makefile](https://github.com/FredHutch/Oncoscape/blob/develop/Oncoscape/inst/scripts/pca/makefile) or added to a collection of tabs through the `apps` directory [Oncoscape/inst/scripts/apps/](https://github.com/FredHutch/Oncoscape/blob/develop/Oncoscape/inst/scripts/apps/oncoscape/widget.html).
 
+### Oncoscape Integration and Deployment Pipeline
+
+
 
 ### What needs to be done?
 
