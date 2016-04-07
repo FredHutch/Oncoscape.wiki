@@ -16,7 +16,7 @@ Server-Http.JS - Oncoscapes HTTP server based on Node Express
 Server-Socket.JS - Oncoscapes Socker server based on SockJS
 R-process.JS - Node process that gets spawned for every connected client.  This allows socket communications to be passed to R for processing.
 
-###### /Server/Public
+##### /Server/Public
 The server public directory contains the production files that are generated as a result of running /client/gulp build.  For more information on these files and the production build process see the ‘Build Process’ section of this documentation.
 
 ### /Client
@@ -32,20 +32,20 @@ Protractor.conf.js - Protractor Test Framework Configuration For Angular.JS Le
 
 
 
-###### /Client/Bower_Components
+##### /Client/Bower_Components
 Contains all javascript, CSS and HTML resources managed by bower.  These files are injected into the HTML via gulp and used by the build process.  Learn More: http://bower.io/
 
-###### /Client/E2E
+##### /Client/E2E
 Contains end to end tests to be executed by Karma and Protractor.   Learn More: https://angular.github.io/protractor/#/
 
-###### /Client/Gulp
+##### /Client/Gulp
 Contains gulp build instructions that govern the production build process; automated testing framework, development environment and more. 
 Learn More: http://gulpjs.com/
 
-###### /Client/Node_Modules
+##### /Client/Node_Modules
 Contains all NodeJS modules required by Gulp
 
-###### /Client/Src
+##### /Client/Src
 The client source directory is the most important directory to be aware of when developing new features for Oncoscape.  The is the location where all custom client side code and assets should be included.  Oncoscape is a single page application and the Index.HTML file for the site is located in this directory.
 
 /Client/Src/Assets
