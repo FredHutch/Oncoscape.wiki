@@ -54,8 +54,7 @@ In the current incarnation, each feature contains a widget.html and Module.js fi
 -eg [Oncoscape/inst/scripts/pca/makefile](https://github.com/FredHutch/Oncoscape/blob/develop/Oncoscape/inst/scripts/pca/makefile) or added to a collection of tabs through the `apps` directory [Oncoscape/inst/scripts/apps/](https://github.com/FredHutch/Oncoscape/blob/develop/Oncoscape/inst/scripts/apps/oncoscape/widget.html).
 
 ### Oncoscape Integration and Deployment Pipeline
-
-
+![oncoscape_integration_deployment_pipeline](https://cloud.githubusercontent.com/assets/1596638/14364283/f9f9bc40-fcbc-11e5-9583-aada346a4261.png)
 
 ### What needs to be done?
 
