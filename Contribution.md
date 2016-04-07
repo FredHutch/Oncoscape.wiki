@@ -35,24 +35,9 @@ Check out our [cheatsheet](https://github.com/FredHutch/Oncoscape/blob/develop/c
 
 ### How is the codebase organized?
 
-Oncoscape uses websockets to pass JSON messages between web browsers and computational servers using the [chinook protocol](https://github.com/oncoscape/chinook).
-
-The `Oncoscape` library is a R package that connects 3 major components: 
-
- - **Data** - molecular profiles, sequencing results, clinical histories, regulatory networks, etc
- - **Analysis** - computational methods and tools
- - **Display** - where to present the data - e.g. a website using JS, JQuery, HTML, CSS, etc
+Architecture
+Oncoscape’s client side architecture is based on the Angular JS framework.  Angular provides a wealth of tutorials, active user community and documentation to the Oncoscape’s contributors.  Please refer to the following links to learn more about Angular.  For information on our specific implementation of Angular see the [Files + Folders](https://github.com/FredHutch/Oncoscape/wiki/Files---Folders) section below.
  
-Currently, we use R packages to store data and perform computational analysis.  
-
-Each dataset is an instance of the `SttrDataPackage` class, with molecular data organized into simple data.frames and matrices and the clinical histories represented by the `PatientHistory` class. The unit tests for each dataset are a great way to get familiar with the accessor functions - eg [dataPackages/TCGAgbm/inst/scripts/test_TCGAgbm.R](https://github.com/FredHutch/Oncoscape/blob/develop/dataPackages/TCGAgbm/inst/unitTests/test_TCGAgbm.R)
-
-For computationally intensive  or complex analyses, there are separate R packages for performing these functions.  These are stored in [analysisPackages](https://github.com/FredHutch/Oncoscape/blob/develop/analysisPackages/) and include methods such as PCA (principle component analysis) and PLSR (partial least squares regression).  Have a bioconductor or other tool you'd like to include?  Add it here!
-
-Creating interactive and coupled displays of data and analysis is a major focus of Oncoscape.  Each feature can be individually developed and loosely coupled for users to pass information among tools using the point-and-click interface.
-In the current incarnation, each feature contains a widget.html and Module.js file that includes all the necessary HTML and Javascript code to interpret and display information.  Features can be developed and deployed individually using the makefile within that folder 
--eg [Oncoscape/inst/scripts/pca/makefile](https://github.com/FredHutch/Oncoscape/blob/develop/Oncoscape/inst/scripts/pca/makefile) or added to a collection of tabs through the `apps` directory [Oncoscape/inst/scripts/apps/](https://github.com/FredHutch/Oncoscape/blob/develop/Oncoscape/inst/scripts/apps/oncoscape/widget.html).
-
 ### Oncoscape Integration and Deployment Pipeline
 ![oncoscape_integration_deployment_pipeline](https://cloud.githubusercontent.com/assets/1596638/14364283/f9f9bc40-fcbc-11e5-9583-aada346a4261.png)
 
