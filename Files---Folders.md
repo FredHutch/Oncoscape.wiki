@@ -1,6 +1,4 @@
-### Files + Folders
-Below is an outline of Oncoscapes folder structure and key files
-
+### Below is an outline of Oncoscapes folder structure and key files
 ### / (Base Directory)
 Contains the following:
 Informational files such as the readme.md, contributors.md license.
