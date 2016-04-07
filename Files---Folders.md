@@ -1,11 +1,11 @@
-### Below is an outline of Oncoscapes folder structure and key files
-### / (Base Directory)
+## Below is an outline of Oncoscapes folder structure and key files
+## / (Base Directory)
 Contains the following:
 Informational files such as the readme.md, contributors.md license.
 Docker install file
 Beta files for MacOS and Linux install scripts
 
-### /Server
+## /Server
 The server directory contains all the files required to run the server portion of Oncoscape.  Of note are the following files:
  Start.JS - Node JS files used to start Oncoscape
 Configuration.JS - Contains default ports used by the Oncoscape server.  All configurations can be overridden using command line arguments
@@ -17,7 +17,7 @@ R-process.JS - Node process that gets spawned for every connected client.  This 
 ##### /Server/Public
 The server public directory contains the production files that are generated as a result of running /client/gulp build.  For more information on these files and the production build process see the ‘Build Process’ section of this documentation.
 
-### /Client
+## /Client
 The client directory contains all of the development client side HTML, Javascript and SCSS.  Moreover it contains the Gulp server manifest and Bower dependencies. (See Instrumentation above)  Files of note include: 
 Bower.json - List of javascript libraries included in Oncoscape Learn More: http://bower.io/ 
 Packages.json - List of node modules necessary to run Gulp 
@@ -83,3 +83,10 @@ Unlike the rest of the directories under App/Components folder, the Oncoscape di
 oncoscape.api.service.js This file contains a user friendly api for interacting with Oncoscapes server.  Every function call defined in this service is asynchronous and returns an Angular Promise.  For a detailed list of available functions see the Oncoscape Service API below.  To invoke a call to the server simply inject ‘osApi’ into your directive; call a function; implement a callback function.  For example:  osApi.getDataSetNames().then(   function(response){    // Handle Response });
  
 oncoscape.socket.provider.js Oncoscape uses SockJS to communicate with the server.  The socket provider javascript file manages these communications and should not be used by any other file than the oncoscape.api.service.js.  The underlying message structure for oncoscape was developed by Paul Shannon and implements the Chinook protocol. 
+
+## /r_modules
+Currently, we use R packages to store data and perform computational analysis.  
+
+Each dataset is an instance of the `SttrDataPackage` class, with molecular data organized into simple data.frames and matrices and the clinical histories represented by the `PatientHistory` class. The unit tests for each dataset are a great way to get familiar with the accessor functions - eg [dataPackages/TCGAgbm/inst/unitTests/test_TCGAgbm.R](https://github.com/FredHutch/Oncoscape/blob/develop/r_modules/dataPackages/TCGAgbm/inst/unitTests/test_TCGAgbm.R)
+
+For computationally intensive  or complex analyses, there are separate R packages for performing these functions.  These are stored in [analysisPackages](https://github.com/FredHutch/Oncoscape/tree/develop/r_modules/analysisPackages/) and include methods such as PCA (principle component analysis) and PLSR (partial least squares regression).  Have a bioconductor or other tool you'd like to include?  Add it here!
