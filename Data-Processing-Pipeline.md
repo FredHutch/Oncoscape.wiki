@@ -27,4 +27,4 @@ TCGA Data Sets & Private Data Sets
 7. Save the product of this phase as an R data object
 
 # Molecular Data Curation and Processing
-TCGA Data Sets & Private Data Sets
+Molecular Data includes DNA mutation, Copy Number Variation (CNV), RNA Expression, Methylation, and Protein level.
