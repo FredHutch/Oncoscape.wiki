@@ -34,7 +34,7 @@ Within the **os.data.batch()** function:
 *[os.tcga.column.enumerations.json](https://github.com/FredHutch/Oncoscape/blob/TCGAPipelineRefactoring/dataPackages/scripts/os.tcga.column.enumerations.json)* records all the raw data field names, the updated names after Phase I process and the classes each fields are cast to.
 
 *[os.tcga.field.enumerations.json](https://github.com/FredHutch/Oncoscape/blob/TCGAPipelineRefactoring/dataPackages/scripts/os.tcga.field.enumerations.json)* records all the raw values that could be mapped and the standardized values after mapping within each class. The Map() function in [tcga.import.R](https://github.com/FredHutch/Oncoscape/blob/TCGAPipelineRefactoring/dataPackages/scripts/tcga.import.R) script will automatically generate Oncoscape classes.
-    
+![Data Pipeline Phase I](https://cloud.githubusercontent.com/assets/1596638/14803570/8da3bbac-0b0f-11e6-8046-0782033379bc.png)    
 ### Phase II - Filter and Process
 We abstract the information from TCGA clinical-related tables into 11 featured objects including:
 
