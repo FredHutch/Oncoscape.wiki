@@ -5,7 +5,7 @@ We love Pull Requests! Your contributions help drive development.
 ## Getting Started
 
 Thanks for your interest in supporting our mission - to develop software that addresses needs in cancer biology and precision medicine.
-Both software development and cancer research require multi-disciplinary expertise and collaboration, and we welcome any and all help whether it be submitting issues, writing docs, making code changes, or even linking/developing entire features.  If you haven't already, start by signing up for a [GitHub account](https://github.com/signup/free).
+Both software development and cancer research require multi-disciplinary expertise and collaboration, and we welcome any and all help whether it be submitting issues, writing docs, making code changes, or even linking/developing entire features.  If you haven't already, start by signing up for a [GitHub account](https://github.com/signup/free).  
 
 
 ## Clone the Oncoscape Repository
@@ -36,7 +36,7 @@ Check out our [cheatsheet](https://github.com/FredHutch/Oncoscape/blob/develop/c
 ### How is the codebase organized?
 
 Architecture
-Oncoscape’s client side architecture is based on the Angular JS framework.  Angular provides a wealth of tutorials, active user community and documentation to the Oncoscape’s contributors.  Please refer to the following links to learn more about Angular.  For information on our specific implementation of Angular see the [Files + Folders](https://github.com/FredHutch/Oncoscape/wiki/Files---Folders) section below.
+Oncoscape’s client side architecture is based on the Angular JS framework.  Angular provides a wealth of tutorials, active user community and documentation to the Oncoscape’s contributors.  Please refer to the following links to learn more about Angular.  For information on our specific implementation of Angular see the [Software Organization wiki](https://github.com/FredHutch/Oncoscape/wiki/Software-Organization).
  
 ### Oncoscape Integration and Deployment Pipeline
 ![oncoscape_integration_deployment_pipeline](https://cloud.githubusercontent.com/assets/1596638/14364283/f9f9bc40-fcbc-11e5-9583-aada346a4261.png)
