@@ -8,7 +8,7 @@ Thanks for your interest in supporting our mission - to develop software that ad
 Both software development and cancer research require multi-disciplinary expertise and collaboration, and we welcome any and all help whether it be submitting issues, writing docs, making code changes, or even linking/developing entire features.  If you haven't already, start by signing up for a [GitHub account](https://github.com/signup/free).  
 
 
-## Clone the Oncoscape Repository
+## 1. Fork/Clone the Oncoscape Repository
 
 ![oncoscape_user_flowchart_final](https://cloud.githubusercontent.com/assets/15098135/12570250/d3c0ab8a-c38a-11e5-85f5-61ff83c27cfe.png)
 
@@ -33,15 +33,12 @@ After doing that, follow the [Installation](https://github.com/FredHutch/Oncosca
 
 Check out our [cheatsheet](https://github.com/FredHutch/Oncoscape/blob/develop/cheatsheet.md) for tips and tricks for some common git commands.
 
-### How is the codebase organized?
+### 2. Review the Software Architecture Documentation
 
 Architecture
 Oncoscape’s client side architecture is based on the Angular JS framework.  Angular provides a wealth of tutorials, active user community and documentation to the Oncoscape’s contributors.  Please refer to the following links to learn more about Angular.  For information on our specific implementation of Angular see the [Software Organization wiki](https://github.com/FredHutch/Oncoscape/wiki/Software-Organization).
  
-### Oncoscape Integration and Deployment Pipeline
-![oncoscape_integration_deployment_pipeline](https://cloud.githubusercontent.com/assets/1596638/14364283/f9f9bc40-fcbc-11e5-9583-aada346a4261.png)
-
-### What needs to be done?
+### 3. What needs to be done?
 
 We have a [`help wanted`](https://github.com/FredHutch/Oncoscape/labels/help%20wanted)
 tag on our issue tracker to indicate tasks which contributors can pick up.
@@ -49,8 +46,7 @@ tag on our issue tracker to indicate tasks which contributors can pick up.
 If you've found something you'd like to contribute to, leave a comment in the issue
 so everyone is aware.
 
-
-## Making Changes
+## 4. Make Changes
 
 When you're ready to make a change, [create a branch](https://help.github.com/articles/fork-a-repo#create-branches) 
 off the `develop` branch. We use `develop` as the working branch for the repository with the most recent contributions and the `master` branch as our production version.  We found these two links very helpful [develop/master branching model](http://nvie.com/posts/a-successful-git-branching-model/) and [github workflow](https://www.atlassian.com/git/tutorials/comparing-workflows)
@@ -61,7 +57,7 @@ Oncoscape relies on testing to ensure existing behavior is unchanged.  This can 
 tests to your code and include it in the testing heirarchy so your code is safe and secure.
 
 
-### Submitting Changes
+### 5. Submit Changes
 
 You can publish your branch from GitHub for Windows, or run this command from
 the Git Shell:
@@ -85,6 +81,9 @@ Some things that will increase the chance that your pull request is accepted.
 * Include unit tests that would otherwise fail without your code, but pass with it.
 * Update the documentation, the surrounding one, examples elsewhere, guides, 
   whatever is affected by your contribution
+
+### 6. Follow the Oncoscape Integration and Deployment Pipeline
+![oncoscape_integration_deployment_pipeline](https://cloud.githubusercontent.com/assets/1596638/14364283/f9f9bc40-fcbc-11e5-9583-aada346a4261.png)
 
 # Additional Resources
 
