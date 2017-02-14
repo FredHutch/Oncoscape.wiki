@@ -3,7 +3,7 @@
 
 [<img src="https://cloud.githubusercontent.com/assets/5760217/14292641/cf872362-fb1d-11e5-97de-7e3eda9ce4cb.png" width="1000">](http://oncoscape.sttrcancer.org)
 ---
-**[ONCOSCAPE](http://oncoscape.sttrcancer.org)** is an open-source, web-accessible visualization tool created at the **[Fred Hutchinson Cancer Research Center (Fred Hutch)](http://www.fredhutch.org/)** under the auspices of the **[Solid Tumor Translational Research](http://www.sttrcancer.org)** initiative to be utilized by researchers and clinicians. 
+**[ONCOSCAPE](http://oncoscape.sttrcancer.org)** is an open-source, web-accessible visualization tool created at the **[Fred Hutchinson Cancer Research Center (Fred Hutch)](http://www.fredhutch.org/)** under the auspices of the **[Seattle Tumor Translational Research](http://www.sttrcancer.org)** initiative to be utilized by researchers and clinicians. 
 
 Oncoscape is a data visualization platform that empowers researchers to discover novel patterns and relationships between clinical and molecular data. Through a suite of interoperable tools, Oncoscape offers a unique and intuitive approach to hypothesis refinement. Both [CRAN](https://cran.r-project.org/) and [Bioconductor](http://bioconductor.org/) offer numerous R software packages for handling large scale biomedical data using open source statistical analysis and visualization methods. Similarly, [AngularJS](https://angularjs.org/) in the browser provides a rich and nimble user experience.		
 
