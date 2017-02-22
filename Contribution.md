@@ -83,7 +83,7 @@ Some things that will increase the chance that your pull request is accepted.
   whatever is affected by your contribution
 
 ### 6. Follow the Oncoscape Integration and Deployment Pipeline
-![oncoscape_integration_deployment_pipeline](https://cloud.githubusercontent.com/assets/1596638/14364283/f9f9bc40-fcbc-11e5-9583-aada346a4261.png)
+![continuousintegration](https://cloud.githubusercontent.com/assets/5760217/23229866/b8fa6cb2-f8f6-11e6-8249-c8d7bab8fcc2.png)
 
 # Additional Resources
 
